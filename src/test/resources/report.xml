@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <encoding>UTF-8</encoding>
+        <protocol>https</protocol>
+        <theme>dark</theme>
+        <documentTitle>Automation Test Report</documentTitle>
+        <reportName>Functional Test Results</reportName>
+        <chartVisibilityOnOpen>true</chartVisibilityOnOpen>
+        <timelineEnabled>true</timelineEnabled>
+    </configuration>
+</extentreports>
